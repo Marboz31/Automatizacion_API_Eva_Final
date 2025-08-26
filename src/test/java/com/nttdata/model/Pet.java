@@ -1,13 +1,13 @@
 package com.nttdata.model;
 
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
-import com.fasterxml.jackson.annotation.*;
 
 @JsonPropertyOrder({"userId", "id", "title", "body" })
-public class Articulo {
+public class Pet {
     private int userId;
     private String id;
     private String title;
+
     private String body;
 
     public int getUserId() {

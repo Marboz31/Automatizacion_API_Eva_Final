@@ -20,7 +20,7 @@ public class PetStoreStep {
                 "  \"id\":" + id +",\n" +
                 "  \"petId\":" + idMascota + ",\n" +
                 "  \"quantity\":" + cantidad + ",\n" +
-                "  \"shipDate\": \"2024-12-17T23:01:18.702Z\",\n" +
+                "  \"shipDate\": \"2025-08-26T02:32:15.362Z\",\n" +
                 "  \"status\": \"placed\",\n" +
                 "  \"complete\": true\n" +
                 "}";
@@ -49,7 +49,7 @@ public class PetStoreStep {
                 .relaxedHTTPSValidation()
                 .baseUri(URL_BASE)
                 .log().all()
-                .get("/store/order/"+orderId)
+                .get("/store/order/" + orderId)
                 .then()
                 .log().all()
                 .extract().response();

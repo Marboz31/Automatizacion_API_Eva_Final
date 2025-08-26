@@ -14,22 +14,22 @@ public class PetStoreStepDef {
 
     @Steps
 
-    PetStoreStep tienda;
+    PetStoreStep PetStore;
 
     @Given("la url es {string}")
-    public void laUrlEs(String url) {tienda.definirURL(url);}
+    public void laUrlEs(String url) {PetStore.definirURL(url);}
 
     @When("creo el orden del pedido mascota con ID {} con PetID {} y quantity {}")
     public void creoElOrdenDelPedidoMascotaConIDConPetIDYQuantity(String id, String idMascota, String cantidad) {
-        tienda.creoOrden(id, idMascota, cantidad);
+        PetStore.creoOrden(id, idMascota, cantidad);
     }
 
     @Then("valido el código de respuesta sea {int}")
-    public void validoElCodigoDeRespuestaSea(int statusCode) {tienda.validacionRespuesta(statusCode);}
+    public void validoElCodigoDeRespuestaSea(int statusCode) {PetStore.validacionRespuesta(statusCode);}
 
 
     @When("consulto la orden con OrderId {string}")
     public void consultoLaOrdenConOrderId(String OrderId) {
-        tienda.consultoOrden(OrderId);
+        PetStore.consultoOrden(OrderId);
     }
 }
